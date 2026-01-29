@@ -1,0 +1,1194 @@
+ 
+ /* header section css  */
+ 
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+        }
+           .icon {
+            padding-left: 20px;
+            font-size: 30px;
+        }
+
+        .profile {
+            color: rgb(28, 2, 2);
+        }
+
+        .profile:hover {
+            color: rgb(28, 2, 2);
+        }
+
+        .navbar-nav {
+            font-size: 18px;
+        }
+
+      button,
+.btn {
+    background-color: #590213;
+    color: white;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    border: none;
+    border-radius: 30px !important;
+    
+}
+
+button:hover,
+.btn:hover {
+    background-color:#FE9124 !important;
+    transform: scale(1.05);
+    color: black;
+}
+        .line {
+    background-color: #FE9124;
+    height: 3px;
+    width: 0;
+    margin: auto;
+    display: block;
+    transition: width 0.3s;
+}
+
+.nav-item:hover .line,
+.line.active {
+    animation: line-grow 0.6s forwards;
+}
+
+@keyframes line-grow {
+    from {
+        width: 0;
+        margin: auto;
+    }
+    to {
+        width: 80%;
+        margin: auto;
+    }
+}
+
+@media screen and (max-width:560px) {
+
+ .navbar-nav .icon{
+    text-align:left;
+
+ }
+
+
+
+
+
+
+}
+
+.user-dropdown {
+    position: relative;
+}
+
+.user-toggle {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 600;
+    color: #590213;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 35px;
+    background: #fff;
+    min-width: 180px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border-radius: 6px;
+    z-index: 999;
+}
+
+.dropdown-menu a,
+.dropdown-menu button {
+    padding: 10px 15px;
+    display: block;
+    width: 100%;
+    border: none;
+    background: none;
+    text-align: left;
+    cursor: pointer;
+    color: #333;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu button:hover {
+    background: #f5f5f5;
+}
+
+.show {
+    display: block;
+}
+
+.log{
+    background-color:none;
+}
+
+/* SIDE CART */
+.side-cart {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 350px;
+    height: 100vh;
+    background: #fff;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+    transition: 0.4s ease;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+}
+
+.side-cart.open {
+    right: 0;
+}
+
+.side-cart-header {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.side-cart-header button {
+    background: none;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.side-cart-body {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.empty-cart {
+    text-align: center;
+    color: #777;
+}
+
+.side-cart-footer {
+    padding: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.checkout-btn {
+    display: block;
+    background: #AC0205;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+
+/* Homepage css  */
+.homepage{
+    background-image: url('../frontend_images/1748345809_banner_image.webp');
+    height: 500px;
+    background-size:100% 100%;
+}
+
+  .second-content {
+            background-color: #FE9124;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+            font-size: 18px;
+        }
+
+        .text{
+    color:white;
+    margin-top:40%;
+    font-weight:bold;
+    font-size:40px;
+
+}
+
+  .pooja-content {
+            text-align: justify;
+            padding: 25px;
+            line-height:2rem;
+        }
+
+             .puja{
+            border:1px solid black;
+            background-color:#FFFFFF;
+            width: 100%;
+            height: auto;
+            border-radius:5px;
+            cursor: pointer;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+            .puja-img{
+            position: relative;
+            object-fit:cover;
+            height: 350px;
+            width: 100%;
+        }
+
+
+         .puja-img-one{
+            background-image:url('../frontend_images/1742807920_pujaimage.webp');
+            height: 350px;
+            width:100%;
+            background-size:100% 100%;
+            position: relative;
+        }
+         .puja-img-second{
+            background-image:url('../frontend_images/1742807985_pujaimage.webp');
+            height: 350px;
+            width:100%;
+            background-size:100% 100%;
+            position: relative;
+        }
+
+        .heart{
+            position: absolute;
+            top:10%;
+            left:85%;
+            color:white;
+        }
+
+        .puja-img1-one{
+            background-image:url('../frontend_images/1742807920_pujaimage.webp');
+            height: 200px;
+            width:100%;
+            background-size:100% 100%;
+            position: relative;
+        }
+        .puja-img1-second{
+              background-image:url('../frontend_images/1742807386_havanimage.webp');
+            height: 200px;
+            width:100%;
+            background-size:100% 100%;
+            position: relative;
+        }
+        .puja-img1-third{
+              background-image:url('../frontend_images/1742807442_havanimage.webp');
+            height: 200px;
+            width:100%;
+            background-size:100% 100%;
+            position: relative;
+        }
+        .puja-img1-forth{
+              background-image:url('../frontend_images/1742807542_havanimage.webp');
+            height: 200px;
+            width:100%;
+            background-size:100% 100%;
+            position: relative;
+        }
+
+        
+
+        .heart1{
+            position: absolute;
+            top:10%;
+            left:80%;
+            color:white;
+        }
+
+        .puja-blank{
+    background-color:#AC0205;
+    height: 20px;
+    width: 100%;
+}
+
+.havan-name{
+    text-align:center;
+    color:rgba(89, 2, 19, 1);
+    font-size:13pt;
+}
+
+.puja-title{
+    font-weight:bold;
+    font-size:22px;
+    padding-top:15px;
+}
+
+.puja-description{
+    text-align:justify;
+    font-size:12pt;
+    color: rgba(0, 0, 0, 1);
+}
+
+.list-1{
+    font-size:11pt;
+}
+
+.puja-date{
+    display:flex;
+    justify-content:space-between;
+    padding: 0px 15px;
+}
+
+.dat{
+     color: rgba(0, 0, 0, 1);
+    font-size: 12pt;
+    font-weight: bold;
+    padding-top: 5px;
+    padding-left: 10px;
+}
+
+.participate{
+    height: 2rem;
+    width: 11rem;
+    background-color: #AC0205;
+    border-radius: 5px;
+    border: none;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 1);
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.participate:hover{
+   background-color:#FE9124 !important;
+    transform: scale(1.05);
+    color: white;
+
+
+}
+
+.puja-img1{
+            position: relative;
+            object-fit:cover;
+            height: 200px;
+            width: 100%;
+}
+
+.img-bg1{
+    height: 200px;
+    width: 100%;
+}
+.havan-name1{
+    text-align:center;
+    color:rgba(89, 2, 19, 1);
+    font-size:11pt;
+}
+
+.puja-title1{
+    font-weight:bold;
+    font-size:12pt;
+    padding-top:10px;
+}
+.puja-description1{
+    text-align:justify;
+    font-size:9pt;
+    color: rgba(0, 0, 0, 1);
+}
+.list-2{
+    font-size:10pt;
+}
+.puja-date1{
+    display:flex;
+    justify-content:space-between;
+    padding: 0px 8px;
+}
+.participate1{
+    height: 2rem;
+    width: 11rem;
+    background-color: #AC0205;
+    border-radius: 5px;
+    border: none;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 1);
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.participate1:hover{
+   background-color:#FE9124 !important;
+    transform: scale(1.05);
+    color: white;
+
+
+}
+
+.devotional{
+    background-color:#360259;
+}
+
+.devo-head p{
+ color:#FFE23B;
+ font-size:2rem;
+ padding:10px;
+}
+
+.devo-para p{
+    text-align:justify;
+    color:#ffffff;
+    padding:10px;
+}
+
+.first-para{
+    color: #78D7FF;
+    margin-top: 10px;
+    margin-left: 1.5rem;
+    text-align: center;
+}
+
+.puja-package{
+        background-color: #FE912480;
+        height: auto;
+        width: 100%;
+        padding-top:1rem;
+        padding-bottom:4rem;
+}
+
+.pack{
+    border:none;
+    width: 100%;
+    height: auto;
+    background-color:#ffffff;
+}
+
+.package-content1{
+    display:flex;
+    background-color:rgba(3, 37, 108, 1);
+    justify-content:space-between;
+    height: 150px;
+}
+
+.pack-head{
+    color:#ffffff;
+    padding:15px;
+}
+.pack-img{
+    height: 150px;
+}
+
+.ni{
+    width: 15px;
+    height: 8px;
+    background-color:black;
+    margin:0px 5px;
+}
+
+.package-content2{
+    display:flex;
+  background-color:#B48B6F;
+    justify-content:space-between;
+    height: 150px;
+}
+
+.package-content3{
+    display:flex;
+  background-color:#C12B08;;
+    justify-content:space-between;
+    height: 150px;
+}
+
+.box{
+    width: 100%;
+    height: auto;
+    border-radius:10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    
+}
+
+.butt{
+    padding-left:40%;
+    margin-top:10%;
+    margin-left:10p%;
+}
+
+.ask-head{
+    margin-top:4%;
+    margin-bottom:4%;
+    
+}
+
+.live-broadcast{
+    background-color:#f8ecdc;
+}
+
+.live-para{
+    text-align: justify;
+
+    line-height:2rem;
+}
+
+
+
+
+
+ 
+ /* Puja section css  */
+
+   .second-content {
+            background-color: #FE9124;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+            font-size: 18px;
+        }
+
+        .bread{
+    color:white;
+    font-weight:bold;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.bread:hover{
+color:#ffffff;
+text-decoration:none;
+}
+
+.puja-section{
+    background-image:url('../frontend_images/1748345937_pujabanner_image.webp');
+    background-size:100% 100%;
+    height: 450px;
+}
+
+.text1{
+    color:white;
+    margin-top:23%;
+    font-weight:bold;
+    font-size:30px;
+}
+
+.inputpuja {
+    height: 3rem;
+    border-radius: 12px;
+    border: 1px solid rgba(46, 46, 46, 1);
+    color: rgba(46, 46, 46, 1);
+    width: 100%;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.filterbtn {
+    height: 3rem;
+    width: 100%;
+    background-color: #AC0205;
+    border-radius: 12px;
+    border: none;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 1);
+    font-size: 1rem;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+  .puja{
+            border:1px solid black;
+            background-color:#FFFFFF;
+            width: 100%;
+            height: auto;
+            border-radius:5px;
+            cursor: pointer;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+            .puja-img{
+            position: relative;
+            object-fit:cover;
+            height: 350px;
+            width: 100%;
+        }
+
+        .puja-img-first1{
+    background-image:url('frontend_images/1742807920_pujaimage.webp');
+            height: 300px;
+            width:100%;
+            background-size:100% 100%;
+            position: relative;
+}
+
+
+         .puja-img-second2{
+            background-image:url('frontend_images/1742807985_pujaimage.webp');
+            height: 300px;
+            width:100%;
+            background-size:100% 100%;
+            position: relative;
+        }
+
+        .puja-img-third{
+    background-image:url('frontend_images/1742807386_havanimage.webp');
+            height: 300px;
+            width:100%;
+            background-size:100% 100%;
+            position: relative;
+
+}
+
+.puja-img-forth{
+     background-image:url('frontend_images/1742807442_havanimage.webp');
+            height: 300px;
+            width:100%;
+            background-size:100% 100%;
+            position: relative;
+}
+.puja-img-fifth{
+     background-image:url('frontend_images/1742807542_havanimage.webp');
+            height: 300px;
+            width:100%;
+            background-size:100% 100%;
+            position: relative;
+}
+
+.puja-img-sixth{
+     background-image:url('frontend_images/1742808348_pujaimage.webp');
+            height: 300px;
+            width:100%;
+            background-size:100% 100%;
+            position: relative;
+}
+
+        .heart{
+            position: absolute;
+            top:10%;
+            left:85%;
+            color:white;
+        }
+
+      
+     
+        .puja-blank{
+    background-color:#AC0205;
+    height: 20px;
+    width: 100%;
+}
+
+.havan-name{
+    text-align:center;
+    color:rgba(89, 2, 19, 1);
+    font-size:13pt;
+}
+
+.puja-title{
+    font-weight:bold;
+    font-size:22px;
+    padding-top:15px;
+}
+
+.puja-description{
+    text-align:justify;
+    font-size:12pt;
+    color: rgba(0, 0, 0, 1);
+}
+
+.list-1{
+    font-size:11pt;
+}
+
+.puja-date{
+    display:flex;
+    justify-content:space-between;
+    padding: 0px 15px;
+}
+
+.dat{
+     color: rgba(0, 0, 0, 1);
+    font-size: 12pt;
+    font-weight: bold;
+    padding-top: 5px;
+    padding-left: 10px;
+}
+
+.participate{
+    height: 2rem;
+    width: 11rem;
+    background-color: #AC0205;
+    border-radius: 5px;
+    border: none;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 1);
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.participate:hover{
+   background-color:#FE9124 !important;
+    transform: scale(1.05);
+    color: white;
+
+
+}
+
+.puja-img {
+    height: 300px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+
+/* Remedy Puja section css  */
+
+     
+
+
+      
+
+      
+
+      
+
+        .filterbtn {
+            height: 3rem;
+            width: 100%;
+            background-color: #AC0205;
+            border-radius: 12px;
+            border: none;
+            text-decoration: none;
+            color: rgba(255, 255, 255, 1);
+            font-size: 1rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .puja {
+            border: 1px solid black;
+            background-color: #FFFFFF;
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .puja-img {
+            position: relative;
+            object-fit: cover;
+            height: 350px;
+            width: 100%;
+        }
+
+        .puja-img-first1 {
+            background-image: url('frontend_images/1742807920_pujaimage.webp');
+            height: 300px;
+            width: 100%;
+            background-size: 100% 100%;
+            position: relative;
+        }
+
+
+        .puja-img-second2 {
+            background-image: url('frontend_images/1742807985_pujaimage.webp');
+            height: 300px;
+            width: 100%;
+            background-size: 100% 100%;
+            position: relative;
+        }
+
+        .puja-img-third {
+            background-image: url('frontend_images/1742807386_havanimage.webp');
+            height: 300px;
+            width: 100%;
+            background-size: 100% 100%;
+            position: relative;
+
+        }
+
+        .puja-img-forth {
+            background-image: url('frontend_images/1742807442_havanimage.webp');
+            height: 300px;
+            width: 100%;
+            background-size: 100% 100%;
+            position: relative;
+        }
+
+        .puja-img-fifth {
+            background-image: url('frontend_images/1742807542_havanimage.webp');
+            height: 300px;
+            width: 100%;
+            background-size: 100% 100%;
+            position: relative;
+        }
+
+        .puja-img-sixth {
+            background-image: url('frontend_images/1742808348_pujaimage.webp');
+            height: 300px;
+            width: 100%;
+            background-size: 100% 100%;
+            position: relative;
+        }
+
+        .heart {
+            position: absolute;
+            top: 10%;
+            left: 85%;
+            color: white;
+        }
+
+
+
+        .puja-blank {
+            background-color: #AC0205;
+            height: 20px;
+            width: 100%;
+        }
+
+        .havan-name {
+            text-align: center;
+            color: rgba(89, 2, 19, 1);
+            font-size: 13pt;
+        }
+
+        .puja-title {
+            font-weight: bold;
+            font-size: 22px;
+            padding-top: 15px;
+        }
+
+        .puja-description {
+            text-align: justify;
+            font-size: 12pt;
+            color: rgba(0, 0, 0, 1);
+        }
+
+        .list-1 {
+            font-size: 11pt;
+        }
+
+        .puja-date {
+            display: flex;
+            justify-content: space-between;
+            padding: 0px 15px;
+        }
+
+        .dat {
+            color: rgba(0, 0, 0, 1);
+            font-size: 12pt;
+            font-weight: bold;
+            padding-top: 5px;
+            padding-left: 10px;
+        }
+
+        .participate {
+            height: 2rem;
+            width: 11rem;
+            background-color: #AC0205;
+            border-radius: 5px;
+            border: none;
+            text-decoration: none;
+            color: rgba(255, 255, 255, 1);
+            font-size: 0.9rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .participate:hover {
+            background-color: #FE9124 !important;
+            transform: scale(1.05);
+            color: white;
+
+
+        }
+
+        .imagepart {
+    height: 25%;
+    width: 25%;
+    padding: 3px;
+    padding-top: 1rem;
+}
+
+.rempuja1{
+    padding:10px 20px;
+    
+    text-decoration:none;
+    color:#2e2e2e;
+    border:1px solid black;
+    border-radius:12px;
+    font-size:18px;
+
+}
+
+.rempuja1:hover{
+    color:#2e2e2e;
+}
+.rempuja2{
+    padding:10px;
+    text-decoration:none;
+    color:white;
+    border:1px solid black;
+    border-radius:12px;
+    background-color:#AC0205;
+    font-size:18px;
+
+}
+
+.rempuja2:hover{
+    color:white;
+}
+
+.tem-sel{
+    font-weight:bold;
+    color:#AC0205;
+    font-size:20px;
+}
+
+
+.anchors .anchor{
+    color:#2e2e2e;
+}
+
+.anchors .active1{
+    color: #AC0205;
+    font-weight:bold;
+    border:1px solid #AC0205;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+.anchors .anchor:hover{
+    color:#2e2e2e;
+}
+
+.anchors .active1:hover{
+    color:#AC0205;
+}
+
+.abt{
+    font-size:42px;
+    color:#AC0205;
+    font-weight:600;
+}
+
+.abt-para{
+    text-align:justify;
+    font-size:1.1rem;
+}
+
+.round{
+    background-color:white;
+    border-radius:50%;
+    height: 100px;
+    width: 100px;
+    margin: 20px auto;
+    display: flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.card-para{
+    text-align:justify;
+    font-size:14px;
+    margin-top:20px;
+}
+
+.benefits-wrapper{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+.benefit-card{
+  height: 100%;
+  width: 100%;
+}
+
+@media (max-width: 768px){
+  .benefits-wrapper{
+    grid-template-columns: 1fr;
+  }
+}
+
+.puja-package{
+        background-color: #FE912480;
+        height: auto;
+        width: 100%;
+        padding-top:1rem;
+        padding-bottom:4rem;
+}
+
+.pack{
+    border:none;
+    width: 100%;
+    height: auto;
+    background-color:#ffffff;
+}
+
+.package-content1{
+    display:flex;
+    background-color:rgba(3, 37, 108, 1);
+    justify-content:space-between;
+    height: 200px;
+}
+
+.pack-head{
+    color:#ffffff;
+    padding:15px;
+}
+.pack-img{
+    height: 150px;
+}
+
+.ni{
+    width: 15px;
+    height: 8px;
+    background-color:black;
+    margin:0px 5px;
+}
+
+.package-content2{
+    display:flex;
+  background-color:#B48B6F;
+    justify-content:space-between;
+    height: 200px;
+}
+
+.package-content3{
+    display:flex;
+  background-color:#C12B08;;
+    justify-content:space-between;
+    height: 200px;
+}
+
+.box{
+    width: 100%;
+    height: auto;
+    border-radius:10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    
+}
+
+.butt{
+    padding-left:40%;
+    margin-top:10%;
+    margin-left:10p%;
+}
+
+.blank {
+    height: 3px;
+    width: 143px;
+    border: 1px solid white;
+    background-color: black;
+    margin-top:10px ;
+}
+
+.anchor{
+  cursor:pointer;
+  font-weight:500;
+}
+
+.anchor.active1{
+  border-bottom:2px solid #d35400;
+  color:#d35400;
+}
+
+.tab-content{
+  margin-top:18px;
+}
+
+
+.rupees {
+    font-size: 31px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* footer section css  */
+ 
+ 
+ .footer-section{
+    background-color: #fe9124;
+    height: auto;
+    width: 100%;
+    padding-top: 3rem;
+    padding-bottom: 1rem;
+}
+
+.des{
+    line-height:2rem;
+    font-size:11pt;
+    
+}
+
+.navi-link li a{
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:10pt;
+    line-height:2.5rem;
+    
+}
+
+.navi-link li a:hover{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:10pt;
+    
+    
+}
+
+.circle{
+    border-radius:50%;
+    border:1px solid #590213;
+    padding:8px;
+}
+
+.circle i{
+    color:#590213;
+}
